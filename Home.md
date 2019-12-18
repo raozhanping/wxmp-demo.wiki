@@ -5,8 +5,8 @@
 #### Nest Template
 
 - 纯多模板嵌套
-  - `nest` true
-  - `nest__B ` true
+  - `nest`      true
+  - `nest__B`   true
 
 ```html
 <template name="nest">
@@ -16,4 +16,11 @@
     <view>I am sub template in nest and named nest__B</view>
   </template>
 </template>
+```
+
+- 外层包裹元素
+  - ``   true
+  - ``   true
+
+```html
 ```
